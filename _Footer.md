@@ -5,5 +5,6 @@
 
 Este proyecto es realizado por un grupo de estudiantes de Computer Science en [UTEC](https://utec.edu.pe/).
 
+:)
 ---
 
