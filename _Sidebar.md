@@ -1,4 +1,4 @@
-* [Inicio](Home)
-* [Documentación](Documentación)
-* [Recursos](Recursos)
+* [Inicio]
+* [Documentación]
+* [Recursos]
  
