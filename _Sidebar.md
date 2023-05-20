@@ -1,4 +1,14 @@
-* Inicio
-* [Documentación]
-* [Recursos]
- 
+- 1. Introducción
+- 2. Descripción del caso de estudio planteado
+- 3. Importancia del Blockchain
+- 4. Explicación de la estructura de datos Blockchain
+  - 4.1. Estrategia para asegurar la integridad del contenido
+  - 4.2. Implementación del algoritmo "proof of work"
+- 5. Estructuras de datos utilizadas en la aplicación
+- 6. Análisis de complejidad en notación Big O
+  - 6.1. Método de inserción
+  - 6.2. Método de búsqueda
+- 7. Comparación de Blockchain con índices vs sin índices
+- 8. Conclusiones
+- 9. Referencias bibliográficas
+
