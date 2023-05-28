@@ -7,7 +7,7 @@ Grupo 7 | Proyecto de Algoritmos y Estructuras de Datos (CS2023) - Teoría 2 | U
 * Rivera Cerrón, Mauricio Manuel [@integrante1](https://github.com/integrante1)
 * Arteaga Montes, Stuart Diego [@SDAM26](https://github.com/SDAM26)
 * Cahuana Condori, Kelvin Andreí [@andrewkc](https://github.com/andrewkc)
-
+* Antúnez Alfaro, Max Bryam [@MaxAntunez404](https://github.com/MaxAntunez404)
 
 ## 1. Introducción
 
