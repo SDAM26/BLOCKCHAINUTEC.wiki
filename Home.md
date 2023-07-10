@@ -560,15 +560,73 @@ private:
     void removeInternal(TK x, TV y, Node* cursor, Node* child);
 };
 ```
+```cpp
+class Transfer {
+private:
+    double amount;
+    std::string sender;
+    std::string receiver;
+    std::time_t time_stamp;
+    std::size_t id_block;
+    
+public:
+    Transfer();
+    Transfer(double amount, std::string sender, std::string receiver);
+    double getAmount();
+    std::string getSender();
+    std::string getReceiver();
+    std::size_t getIdBlock();
+    std::string getTimeStamp();
+    void setIdBlock(std::size_t index);
 
-## 6. Análisis de complejidad en notación Big O
+    friend std::ostream& operator<<(std::ostream& os, const Transfer& Transfer);
+};
+```
+## 6. Análisis de complejidad
 
-### 6.1. Método de insertar
+A continuación, se muestran los resultados de una experimentación donde se compara el tiempo de ejecución de algunas consultas utilizando las estructuras de indexación y obviándolas realizando una búsqueda lineal. 
 
-### 6.2. Método de búsqueda
+- **search**: Hash index vs Linear search
 
-## 7. Comparación de Blockchain con índices vs sin índices
+| Input size (blocks) | Hash index time (ms) | Linear search time (ms) |
+| --------------------| -------------------- | ----------------------- |
+| 10                  | 2 | 5 |
+| 100                 | 3 | 25 |
+| 1 000               | 2 | 182 |
+| 10 000              | 3 | 461 |
+| 100 000             | 3 | 2 190 |
 
-## 8. Conclusiones
+![](imagenes/imagen1.png "imagen1")
 
-## 9. Referencias bibliográficas
+- **range_search**: B+ Tree index vs Linear search
+
+| Input size (blocks) | B+ Tree index time (ms) | Linear search time (ms) |
+| --------------------| ----------------------- | ----------------------- |
+| 10                  | 1 | 205 |
+| 100                 | 3 | 2 625 |
+| 1 000               | 9 | 2 308 |
+| 10 000              | 84 | 29 229 |
+| 100 000             | 405 | 211 980 |
+
+![](imagenes/imagen2.png "imagen2")
+
+
+- **starts_with**: Trie index vs Linear search
+
+| Input size (blocks) | Trie index time (ms) | Linear search time (ms) |
+| --------------------| ----------------------- | ----------------------- |
+| 10                  | 2 | 194 |
+| 100                 | 4 | 156 |
+| 1 000               | 32 | 2 863 |
+| 10 000              | 45 | 6 388 |
+| 100 000             | 118 | 18 012 |
+
+![](imagenes/imagen3.png "imagen3")
+
+Este análisis empírico muestra el impacto de la indexación de datos sobre los tiempos de acceso.
+
+## 7. Conclusiones
+- El uso de estructuras de datos en la implementación de la Blockchain permite el óptimo performance de la aplicación bancaria.
+- Estructuras de indexación permiten el acceso rápido y eficiente a los datos de la Blockchain.
+## 8. Referencias bibliográficas
+- Beneficios de blockchain - IBM Blockchain | IBM. (n.d.). https://www.ibm.com/mx-es/topics/benefits-of-blockchain#:~:text=Blockchain%20aumenta%20la%20confianza%2C%20la,gracias%20a%20sus%20nuevas%20eficiencias.&text=Blockchain%20para%20empresas%20utiliza%20un,acceder%20los%20miembros%20con%20permiso.
